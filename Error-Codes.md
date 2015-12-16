@@ -1,15 +1,14 @@
-When issues arise, Diffbot APIs return the following fields in a JSON response:
+## HTTP Status Codes
+The oEmbed API attempts to return appropriate [HTTP status codes](http://en.wikipedia.org/wiki/List_of_HTTP_status_codes) for every request.
+When issues arise, oEmbed API return the following fields in a JSON response:
 
 FIELD | RESPONSE
 :--- | :---
-`error` | Description of the error
-`errorCode` | Error code per the chart below
+`message` | Description of the error
+`code` | Error code per the chart below
 
 ```json
-{
-     "error": "Could not download page (404)",
-     "errorCode": 404
-}
+{"errors": [{"message": "Sorry, that page does not exist", "code": 404}]}
 ```
 
 ## Possible errors returned:
