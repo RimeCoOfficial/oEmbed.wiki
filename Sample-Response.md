@@ -6,7 +6,7 @@ to-shop-online
 ```
 will result in this API response:
 
-``json
+```json
 {
   "request": {
     "pageUrl": "http://blog.diffbot.com/diffbots-new-product-api-teaches-robots-to-shop-online",
