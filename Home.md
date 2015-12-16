@@ -1,3 +1,5 @@
+[[img/oEmbedFeaturedImage.png]]
+
 Welcome to the oEmbed wiki!
 
 - [[API]]
