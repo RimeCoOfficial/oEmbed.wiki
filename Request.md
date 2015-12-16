@@ -1,7 +1,7 @@
 To use the API, perform a HTTP GET request on the following endpoint:
 
 ```
-http://api.diffbot.com/v3/article
+http://api.rime.co/oembed
 ```
 
 Provide the following arguments:
