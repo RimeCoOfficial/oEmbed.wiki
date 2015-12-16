@@ -1,7 +1,7 @@
 ## Example Response
 Because the below classified page is an article, its full contents are extracted using the Article API:
 
-```
+```json
 {
   "request": {
     "pageUrl": "http://tcrn.ch/Jw7ZKw",
