@@ -18,4 +18,6 @@ FIELD | DESCRIPTION
 `publisher_region` | If known, the region of the article publication.
 `publisher_country` | If known, the country of the article publication.
 `page_url` | URL of submitted page / page from which the article is extracted.
-`resolvedPageUrl` | Returned if the pageUrl redirects to another URL.
+`resolved_page_url` | Returned if the `page_url` redirects to another URL.
+`links` | Returns a top-level object (`links`) containing all hyperlinks found on the page.
+`meta` | Returns a top-level object (`meta`) containing the full contents of page `meta` tags, including sub-arrays for [OpenGraph](http://ogp.me/) tags, [Twitter Card](https://dev.twitter.com/docs/cards/markup-reference) metadata, [schema.org](http://www.schema.org/) microdata, and -- if available -- [oEmbed](http://www.oembed.com/) metadata.
