@@ -5,7 +5,7 @@ FIELD | RESPONSE
 `error` | Description of the error
 `errorCode` | Error code per the chart below
 
-```
+```json
 {
      "error": "Could not download page (404)",
      "errorCode": 404
