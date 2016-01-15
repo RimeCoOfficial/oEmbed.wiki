@@ -2,6 +2,8 @@
 
 Welcome to the oEmbed wiki!
 
+[[Why OEmbed]]
+
 - [[API]]
   - [[Request]]
   - [[Response]]
